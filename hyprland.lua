@@ -42,7 +42,7 @@ hl.config({
       enabled = true,
       range = 22,
       scale = 2.0,
-      render_power = 5,
+      render_power = 4,
       color = "rgba(11ff2570)",
       color_inactive = "rgba(0d1618d8)",
     },
